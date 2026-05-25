@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Mariana Anderson - CV</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800&family=Source+Sans+3:wght@300;400;600;700&display=swap" rel="stylesheet">
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    font-family: 'Source Sans 3', sans-serif;
+    background: #e5e5e5;
+    padding: 30px 0;
+    display: flex;
+    justify-content: center;
+    color: #2c2c2c;
+  }
+
+  .cv {
+    width: 820px;
+    background: #fff;
+    display: flex;
+    box-shadow: 0 8px 30px rgba(0,0,0,.18);
+    min-height: 1160px;
+  }
+
+  /* ============ LEFT SIDEBAR ============ */
+  .sidebar {
+    width: 35%;
+    background: #2f3e4f;
+    color: #fff;
+    padding: 45px 30px 45px;
+  }
+
+  .photo-wrap {
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    overflow: hidden;
+    margin: 0 auto 50px;
+    background: #cfd5dc;
+    border: 3px solid #fff;
+  }
+  .photo-wrap img,
+  .photo-wrap svg { width: 100%; height: 100%; object-fit: cover; display: block; }
+
+  .side-block { margin-bottom: 38px; }
+
+  .side-heading {
+    font-family: 'Playfair Display', serif;
+    font-weight: 800;
+    font-size: 26px;
+    margin-bottom: 4px;
+    color: #fff;
+    letter-spacing: 0.5px;
+  }
+  .side-divider {
+    width: 100%;
+    height: 1px;
+    background: rgba(255,255,255,.25);
+    margin-bottom: 18px;
+  }
+
+  .side-item { margin-bottom: 14px; }
+  .side-item .label {
+    font-weight: 700;
+    font-size: 13.5px;
+    color: #fff;
+    margin-bottom: 2px;
+  }
+  .side-item .value {
+    font-size: 11.5px;
+    color: #c5cad0;
+    font-weight: 300;
+  }
+
+  /* Education entries in sidebar */
+  .edu-block { margin-bottom: 16px; }
+  .edu-block .year { font-size: 12px; color: #c5cad0; }
+  .edu-block .degree { font-size: 13px; font-weight: 700; color: #fff; margin: 1px 0; }
+  .edu-block .uni { font-size: 12px; color: #c5cad0; font-weight: 300; }
+
+  /* Expertise list */
+  .exp-list {
+    list-style: none;
+    padding: 0;
+  }
+  .exp-list li {
+    padding: 5px 0 5px 18px;
+    position: relative;
+    font-size: 13px;
+    color: #e7eaee;
+    font-weight: 400;
+  }
+  .exp-list li::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 11px;
+    width: 5px;
+    height: 5px;
+    background: #fff;
+    border-radius: 50%;
+  }
+
+  /* Language list */
+  .lang-list { list-style: none; padding: 0; }
+  .lang-list li {
+    font-size: 13px;
+    color: #e7eaee;
+    padding: 4px 0;
+    font-weight: 400;
+  }
+
+  /* ============ RIGHT MAIN ============ */
+  .main {
+    width: 65%;
+    background: #fff;
+    padding: 45px 45px 45px 40px;
+  }
+
+  /* Name header */
+  .name-block { margin-bottom: 12px; }
+  .name {
+    font-family: 'Playfair Display', serif;
+    font-size: 42px;
+    font-weight: 800;
+    color: #1f2a35;
+    line-height: 1.05;
+  }
+  .name .last {
+    color: #7a8390;
+    font-weight: 700;
+  }
+  .role {
+    font-size: 15px;
+    letter-spacing: 4px;
+    color: #2a2a2a;
+    margin-top: 4px;
+    font-weight: 400;
+  }
+  .summary {
+    font-size: 11.5px;
+    color: #4a4a4a;
+    line-height: 1.7;
+    margin-top: 14px;
+  }
+
+  /* Main section headings */
+  .main-heading {
+    font-family: 'Playfair Display', serif;
+    font-weight: 800;
+    font-size: 26px;
+    color: #1f2a35;
+    margin: 30px 0 4px;
+  }
+  .main-divider {
+    width: 100%;
+    height: 1px;
+    background: #d6d6d6;
+    margin-bottom: 20px;
+  }
+
+  /* Experience timeline */
+  .timeline {
+    position: relative;
+    padding-left: 28px;
+  }
+  .timeline::before {
+    content: "";
+    position: absolute;
+    left: 6px;
+    top: 8px;
+    bottom: 10px;
+    width: 1px;
+    background: #b8b8b8;
+  }
+  .tl-item {
+    position: relative;
+    margin-bottom: 26px;
+  }
+  .tl-item::before {
+    content: "";
+    position: absolute;
+    left: -28px;
+    top: 4px;
+    width: 13px;
+    height: 13px;
+    border: 1.5px solid #6b6b6b;
+    border-radius: 50%;
+    background: #fff;
+  }
+  .tl-year {
+    font-size: 13px;
+    font-weight: 700;
+    color: #2a2a2a;
+    margin-bottom: 2px;
+  }
+  .tl-company {
+    font-size: 12px;
+    color: #4a4a4a;
+    margin-bottom: 8px;
+  }
+  .tl-job {
+    font-size: 14px;
+    font-weight: 700;
+    color: #1f2a35;
+    margin-bottom: 6px;
+  }
+  .tl-desc {
+    font-size: 11.5px;
+    color: #555;
+    line-height: 1.7;
+  }
+
+  /* Reference */
+  .refs {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+    margin-top: 10px;
+  }
+  .ref-name {
+    font-size: 14px;
+    font-weight: 700;
+    color: #1f2a35;
+    margin-bottom: 2px;
+  }
+  .ref-pos {
+    font-size: 12px;
+    color: #555;
+    margin-bottom: 10px;
+  }
+  .ref-line {
+    font-size: 11.5px;
+    color: #444;
+    margin-bottom: 3px;
+  }
+  .ref-line b {
+    color: #1f2a35;
+    font-weight: 700;
+    display: inline-block;
+    min-width: 50px;
+  }
+
+</style>
+</head>
+<body>
+
+<div class="cv">
+
+  <!-- ============ LEFT SIDEBAR ============ -->
+  <aside class="sidebar">
+
+    <!-- Profile photo -->
+    <div class="photo-wrap">
+      
+      <img src="https://i.ibb.co/ZpPVzZ9W/my-photo.jpg" alt="Profile">
+    </div>
+
+    <!-- Contact -->
+    <div class="side-block">
+      <h2 class="side-heading">Contact</h2>
+      <div class="side-divider"></div>
+
+      <div class="side-item">
+        <div class="label">Phone</div>
+        <div class="value">123-456-7890</div>
+      </div>
+      <div class="side-item">
+        <div class="label">Email</div>
+        <div class="value">hello@reallygreatsite.com</div>
+      </div>
+      <div class="side-item">
+        <div class="label">Address</div>
+        <div class="value">123 Anywhere St., Any City</div>
+      </div>
+    </div>
+
+    <!-- Education -->
+    <div class="side-block">
+      <h2 class="side-heading">Education</h2>
+      <div class="side-divider"></div>
+
+      <div class="edu-block">
+        <div class="year">2008</div>
+        <div class="degree">Enter Your Degree</div>
+        <div class="uni">University/College</div>
+      </div>
+      <div class="edu-block">
+        <div class="year">2008</div>
+        <div class="degree">Enter Your Degree</div>
+        <div class="uni">University/College</div>
+      </div>
+    </div>
+
+    <!-- Expertise -->
+    <div class="side-block">
+      <h2 class="side-heading">Expertise</h2>
+      <div class="side-divider"></div>
+      <ul class="exp-list">
+        <li>UI/UX</li>
+        <li>Visual Design</li>
+        <li>Wireframes</li>
+        <li>Storyboards</li>
+        <li>User Flows</li>
+        <li>Process Flows</li>
+      </ul>
+    </div>
+
+    <!-- Language -->
+    <div class="side-block">
+      <h2 class="side-heading">Language</h2>
+      <div class="side-divider"></div>
+      <ul class="lang-list">
+        <li>English</li>
+        <li>Spanish</li>
+        <li>French</li>
+      </ul>
+    </div>
+
+  </aside>
+
+  <!-- ============ RIGHT MAIN ============ -->
+  <main class="main">
+
+    <!-- Header -->
+    <div class="name-block">
+      <div class="name"><b>Mariana</b> <span class="last">Anderson</span></div>
+      <div class="role">M a r k e t i n g &nbsp; M a n a g e r</div>
+      <p class="summary">
+        Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nullam pharetra in lorem at laoreet.
+        Donec hendrerit libero eget est tempor, quis tempus arcu elementum. In elementum elit at dui
+        tristique feugiat. Mauris convallis, mi at mattis malesuada, neque nulla volutpat dolor,
+        hendrerit faucibus eros nibh ut nunc.
+      </p>
+    </div>
+
+    <!-- Experience -->
+    <h2 class="main-heading">Experience</h2>
+    <div class="main-divider"></div>
+
+    <div class="timeline">
+
+      <div class="tl-item">
+        <div class="tl-year">2019 - 2022</div>
+        <div class="tl-company">Company Name | 123 Anywhere St., Any City</div>
+        <div class="tl-job">Job position here</div>
+        <p class="tl-desc">
+          Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nullam pharetra in lorem at laoreet.
+          Donec hendrerit libero eget est tempor, quis tempus arcu elementum. In elementum elit at dui
+          tristique feugiat. Mauris convallis, mi at mattis malesuada, neque nulla volutpat dolor,
+          hendrerit faucibus eros nibh ut nunc. Proin luctus urna id nunc sagittis dignissim. Sed in
+          libero sed libero dictum dapibus. Vivamus fermentum est eget lorem aliquet, vel tempus metus
+          dignissim. Donec risus arcu, tristique et sollicitudin blandit, iaculis ut nisl. Integer
+          rutrum ultricies fringilla.
+        </p>
+      </div>
+
+      <div class="tl-item">
+        <div class="tl-year">2017 - 2019</div>
+        <div class="tl-company">Company Name | 123 Anywhere St., Any City</div>
+        <div class="tl-job">Job position here</div>
+        <p class="tl-desc">
+          Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nullam pharetra in lorem at laoreet.
+          Donec hendrerit libero eget est tempor, quis tempus arcu elementum. In elementum elit at dui
+          tristique feugiat. Mauris convallis, mi at mattis malesuada, neque nulla volutpat dolor,
+          hendrerit faucibus eros nibh ut nunc. Proin luctus urna id nunc sagittis dignissim. Sed in
+          libero sed libero dictum dapibus. Vivamus fermentum est eget lorem aliquet, vel tempus metus
+          dignissim. Donec risus arcu, tristique et sollicitudin blandit, iaculis ut nisl. Integer
+          rutrum ultricies fringilla.
+        </p>
+      </div>
+
+      <div class="tl-item">
+        <div class="tl-year">2015 - 2017</div>
+        <div class="tl-company">Company Name | 123 Anywhere St., Any City</div>
+        <div class="tl-job">Job position here</div>
+        <p class="tl-desc">
+          Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nullam pharetra in lorem at laoreet.
+          Donec hendrerit libero eget est tempor, quis tempus arcu elementum. In elementum elit at dui
+          tristique feugiat. Mauris convallis, mi at mattis malesuada, neque nulla volutpat dolor,
+          hendrerit faucibus eros nibh ut nunc. Proin luctus urna id nunc sagittis dignissim. Sed in
+          libero sed libero dictum dapibus. Vivamus fermentum est eget lorem aliquet, vel tempus metus
+          dignissim. Donec risus arcu, tristique et sollicitudin blandit, iaculis ut nisl. Integer
+          rutrum ultricies fringilla.
+        </p>
+      </div>
+
+    </div>
+
+    <!-- Reference -->
+    <h2 class="main-heading">Reference</h2>
+    <div class="main-divider"></div>
+
+    <div class="refs">
+      <div>
+        <div class="ref-name">Name Surname</div>
+        <div class="ref-pos">Job position, Company Name</div>
+        <div class="ref-line"><b>Phone :</b> 123-456-7890</div>
+        <div class="ref-line"><b>Email :</b> hello@reallygreatsite.com</div>
+      </div>
+      <div>
+        <div class="ref-name">Name Surname</div>
+        <div class="ref-pos">Job position, Company Name</div>
+        <div class="ref-line"><b>Phone :</b> 123-456-7890</div>
+        <div class="ref-line"><b>Email :</b> hello@reallygreatsite.com</div>
+      </div>
+    </div>
+
+  </main>
+
+</div>
+
+</body>
+</html>
